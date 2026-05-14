@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<loginTicketResponse version="1.0">
+    <header>
+        <source>CN=wsaahomo, O=AFIP, C=AR, SERIALNUMBER=CUIT 33693450239</source>
+        <destination>SERIALNUMBER=CUIT 20263065426, CN=dncleopatra</destination>
+        <uniqueId>2743420244</uniqueId>
+        <generationTime>2018-05-07T18:21:44.486-03:00</generationTime>
+        <expirationTime>2018-05-08T06:21:44.486-03:00</expirationTime>
+    </header>
+    <credentials>
+        <token>PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9InllcyI/Pgo8c3NvIHZlcnNpb249IjIuMCI+CiAgICA8aWQgc3JjPSJDTj13c2FhaG9tbywgTz1BRklQLCBDPUFSLCBTRVJJQUxOVU1CRVI9Q1VJVCAzMzY5MzQ1MDIzOSIgZHN0PSJDTj13c2ZlLCBPPUFGSVAsIEM9QVIiIHVuaXF1ZV9pZD0iMjI0NTYwMzg5MSIgZ2VuX3RpbWU9IjE1MjU3MjgwNDQiIGV4cF90aW1lPSIxNTI1NzcxMzA0Ii8+CiAgICA8b3BlcmF0aW9uIHR5cGU9ImxvZ2luIiB2YWx1ZT0iZ3JhbnRlZCI+CiAgICAgICAgPGxvZ2luIGVudGl0eT0iMzM2OTM0NTAyMzkiIHNlcnZpY2U9IndzZmUiIHVpZD0iU0VSSUFMTlVNQkVSPUNVSVQgMjAyNjMwNjU0MjYsIENOPWRuY2xlb3BhdHJhIiBhdXRobWV0aG9kPSJjbXMiIHJlZ21ldGhvZD0iMjIiPgogICAgICAgICAgICA8cmVsYXRpb25zPgogICAgICAgICAgICAgICAgPHJlbGF0aW9uIGtleT0iMjAyNjMwNjU0MjYiIHJlbHR5cGU9IjQiLz4KICAgICAgICAgICAgPC9yZWxhdGlvbnM+CiAgICAgICAgPC9sb2dpbj4KICAgIDwvb3BlcmF0aW9uPgo8L3Nzbz4K</token>
+        <sign>qNfux/9/4SNF8cZ4Jcv9eAPA4+kujGHrMxzIvM5QIkVm8tJlYv0glKEe0lXKTpnf9RF/95Zd5xLRW3vwD+6GkG63WI1jkY2UCawBq9Tk4PLXfSLCEN7k1vOnETR0eycJPJckTU+VFQzzMo/CWCzYl4XuJPwCK0d5xvc4vtaiWCQ=</sign>
+    </credentials>
+</loginTicketResponse>

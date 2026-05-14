@@ -1,0 +1,32 @@
+.europa{
+	background-image: url('/public/img/europa_chico.png');
+	background-repeat: no-repeat;
+	background-position-x: center;
+	background-position-y: top;
+}
+
+.logo{
+	background-image: url('/public/img/logo_chico.png');
+	background-repeat: no-repeat;
+	background-position-x: center;
+	background-position-y: 25%;
+	background-size: 30%;
+}
+
+.watermarkeuropa {
+    opacity: 0.4;
+    color: WHITE;
+    position: fixed;
+    top: 85%;
+    left: 500px;
+    z-index: -1000;
+}
+
+.watermarempresa {
+    opacity: 0.4;
+    color: WHITE;
+    position: fixed;
+    top: 85%;
+    left: 500px;
+    z-index: -1000;
+}
